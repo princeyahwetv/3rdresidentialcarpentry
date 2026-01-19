@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | ISTEP-ICT Exam</title>
+    <!-- Using Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- LOGIN PAGE (Part 1: Entry) -->
+    <div id="loginPage" class="login-page-wrapper">
+        <div class="login-container">
+            <div class="login-header-strip">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Department_of_Education_%28Philippines%29.svg/1024px-Department_of_Education_%28Philippines%29.svg.png" alt="DepEd Logo">
+                <h2>ISTEP-ICT Platform</h2>
+            </div>
+            <div class="login-body">
+                <div class="login-left">
+                    <h2>Sign in to your account</h2>
+                    <p>Access the Third Quarter Examination for ISTEP-ICT Self Educational Platform.</p>
+                    
+                    <a href="#" class="login-btn-social">
+                        <i class="fab fa-google"></i> &nbsp; Sign in with Google
+                    </a>
+                    <a href="#" class="login-btn-social">
+                        <i class="fab fa-microsoft"></i> &nbsp; Sign in with Microsoft
+                    </a>
+                </div>
+                <div class="login-right">
+                    <h3>Student Information</h3>
+                    <form id="infoForm">
+                        <div class="input-group">
+                            <i class="fas fa-user"></i>
+                            <input type="text" id="firstName" placeholder="First Name" required>
+                        </div>
+                        <div class="input-group">
+                            <i class="fas fa-user"></i>
+                            <input type="text" id="lastName" placeholder="Last Name" required>
+                        </div>
+                        <div class="input-group">
+                            <i class="fas fa-graduation-cap"></i>
+                            <input type="text" id="grade" placeholder="Grade" required>
+                        </div>
+                        <div class="input-group">
+                            <i class="fas fa-users"></i>
+                            <input type="text" id="section" placeholder="Section" required>
+                        </div>
+                        
+                        <button type="submit" class="login-submit-btn">
+                            <i class="fas fa-sign-in-alt"></i> SIGN IN
+                        </button>
+                        
+                        <a href="#" class="forgot-link">Forgot Password?</a>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- DASHBOARD PAGE (Part 2 & 3) -->
+    <div id="dashboardPage" class="wrapper hidden">
+        <!-- Sidebar -->
+        <nav id="sidebar">
+            <div class="sidebar-header">
+                <h3>ISTEP-ICT PLATFORM</h3>
+            </div>
+            
+            <div class="user-panel">
+                <div class="user-image">
+                    <img src="https://ui-avatars.com/api/?name=Student+User&background=random" alt="User Image">
+                </div>
+                <div class="user-info">
+                    <p id="sidebarUserName">Student Name</p>
+                    <span><i class="fa fa-circle text-success"></i> Online</span>
+                </div>
+            </div>
+
+            <ul class="list-unstyled components">
+                <li class="active">
+                    <a href="#"><i class="fas fa-tachometer-alt"></i> &nbsp; Dashboard</a>
+                </li>
+                <li>
+                    <a href="#"><i class="fas fa-book"></i> &nbsp; Exams</a>
+                </li>
+                <li>
+                    <a href="#"><i class="fas fa-chart-bar"></i> &nbsp; Results</a>
+                </li>
+                <li>
+                    <a href="#"><i class="fas fa-user"></i> &nbsp; Profile</a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Page Content -->
+        <div id="content">
+            <!-- Navbar -->
+            <nav class="navbar">
+                <div class="container-fluid">
+                    <div class="navbar-brand">
+                        <i class="fas fa-bars" id="sidebarCollapse"></i>
+                        &nbsp; ISTEP-ICT SELF EDUCATIONAL PLATFORM
+                    </div>
+                    <div class="navbar-right">
+                        <div class="user-menu">
+                            <i class="fas fa-user-circle"></i> <span id="navbarUserName">Student</span> &nbsp; <i class="fas fa-caret-down"></i>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- Main Content -->
+            <div class="main-content">
+                
+                <!-- Welcome Section -->
+                <div class="welcome-section" style="background: #fff; padding: 15px; border-left: 5px solid #e91e63; margin-bottom: 20px; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
+                    <h4 style="margin: 0; color: #333;"><i class="fas fa-hand-holding-heart" style="color: #e91e63;"></i> Welcome Back! Prepare for your success.</h4>
+                </div>
+
+                <!-- Dashboard Widgets -->
+                <div class="dashboard-cards" id="dashboardWidgets">
+                    <div class="card-box bg-blue">
+                        <div class="card-content">
+                            <h3>50</h3>
+                            <p>Total Questions</p>
+                        </div>
+                        <div class="card-icon">
+                            <i class="fas fa-question-circle"></i>
+                        </div>
+                    </div>
+                    <div class="card-box bg-yellow">
+                        <div class="card-content">
+                            <h3>75%</h3>
+                            <p>Passing Score</p>
+                        </div>
+                        <div class="card-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                    </div>
+                    <div class="card-box bg-green">
+                        <div class="card-content">
+                            <h3>Active</h3>
+                            <p>Exam Status</p>
+                        </div>
+                        <div class="card-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                    </div>
+                    <div class="card-box bg-red">
+                        <div class="card-content">
+                            <h3>1</h3>
+                            <p>Attempt Allowed</p>
+                        </div>
+                        <div class="card-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Application Container -->
+                <main id="app">
+                    
+                    <!-- Part 2: Exam Proper -->
+                    <section id="part2" class="active">
+                        <div class="box">
+                            <div class="box-header" style="background-color: var(--secondary-color); display: flex; justify-content: space-between; align-items: center;">
+                                <h3 style="color: #fff; margin: 0;"><i class="fas fa-pen-alt"></i> THIRD QUARTER EXAMINATION IN TLE RESIDENTIAL CARPENTRY</h3>
+                                <div id="timerDisplay" style="color: #fff; font-size: 1.2rem; font-weight: bold; background: rgba(0,0,0,0.2); padding: 5px 15px; border-radius: 5px;">
+                                    <i class="fas fa-clock"></i> 30:00
+                                </div>
+                            </div>
+                            <div class="box-body">
+                                <div id="questionsContainer"></div>
+                                <div style="margin-top: 20px; text-align: right;">
+                                    <button id="submitExam" class="btn btn-primary" style="background: var(--card-green); color: white; border: none;">Submit Exam</button>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Part 3: Interpretation -->
+                    <section id="part3" class="hidden">
+                        <div class="box">
+                            <div class="box-header" style="background-color: var(--card-green);">
+                                <h3 style="color: #fff;"><i class="fas fa-trophy"></i> Examination Result</h3>
+                            </div>
+                            <div class="box-body">
+                                <div id="resultInfo" style="text-align: center; font-size: 1.1rem; margin-bottom: 20px;"></div>
+                                <div id="scoreDisplay"></div>
+                                <div id="interpretationDisplay"></div>
+                                <div style="text-align: center; margin-top: 30px;">
+                                    <button id="restartBtn" class="btn btn-primary"><i class="fas fa-redo"></i> Take Exam Again</button>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                </main>
+            </div>
+
+            <footer>
+                <strong>Copyright &copy; 2026 <a href="#" style="color: #3c8dbc;">ISTEP-ICT</a>.</strong> All rights reserved.
+                <div style="float: right;">
+                    <b>Version</b> 1.0.0
+                </div>
+            </footer>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
